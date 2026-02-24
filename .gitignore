@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+build/
+dist/
+
+# Models and Large Files
+**/models/
+*.gguf
+*.wav
+*.jpg
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Kubernetes
+.kube/
+kubeconfig
